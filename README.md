@@ -1044,6 +1044,6 @@ docker compose up -d
 Ou diretamente:
 
 ```sh
-docker run -d --name cassandra-cluster-lab -p 8080:8080 --stop-timeout 60 ghcr.io/infobarbosa/cassandra-cluster-lab-docker-image:latest
+docker run -d --name cassandra-cluster-lab -p 8080:8080 --stop-timeout 60 ghcr.io/labzinho/cassandra-cluster-lab-docker-image:latest
 
 ```
