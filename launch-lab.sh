@@ -3,7 +3,7 @@
 # Script de Provisionamento Automático - Laboratório Cassandra Cluster Admin
 # Topologia: 6 nós (2 Datacenters x 3 Racks) — Exige instância EC2 com 8 GB RAM
 # Autor: Prof. Barbosa (infobarbosa@gmail.com)
-# Repositório: https://github.com/infobarbosa/cassandra-cluster-administration
+# Repositório: https://github.com/labzinho/cassandra-cluster-administration
 # ==============================================================================
 
 set -euo pipefail

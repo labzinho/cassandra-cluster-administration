@@ -4,7 +4,7 @@ Author: Prof. Barbosa<br>
 Contact: infobarbosa@gmail.com<br>
 Github: [infobarbosa](https://github.com/infobarbosa)
 
-No laboratório [cassandra-widecolumn-demo](https://github.com/infobarbosa/cassandra-widecolumn-demo), o foco é o modelo de dados wide-column e a modelagem orientada a consultas em um único nó. Aquilo que lá precisou ficar no papel — **replicação multi-datacenter entre racks, escolha do coordinator, níveis de consistência locais e globais sob falha (`LOCAL_QUORUM`, `QUORUM`, `EACH_QUORUM`), hinted handoff, read repair e anti-entropia com `nodetool repair`** — é o assunto deste laboratório, agora sobre um **cluster real de 6 nós Apache Cassandra 5 distribuídos em 2 datacenters e 3 racks por datacenter**.
+No laboratório [cassandra-widecolumn-demo](https://github.com/labzinho/cassandra-widecolumn-demo), o foco é o modelo de dados wide-column e a modelagem orientada a consultas em um único nó. Aquilo que lá precisou ficar no papel — **replicação multi-datacenter entre racks, escolha do coordinator, níveis de consistência locais e globais sob falha (`LOCAL_QUORUM`, `QUORUM`, `EACH_QUORUM`), hinted handoff, read repair e anti-entropia com `nodetool repair`** — é o assunto deste laboratório, agora sobre um **cluster real de 6 nós Apache Cassandra 5 distribuídos em 2 datacenters e 3 racks por datacenter**.
 
 Os comandos são copy-paste no terminal do laboratório, na ordem em que aparecem.
 
@@ -96,7 +96,7 @@ O laboratório roda em uma instância **AWS EC2 com 8 GB de RAM** (`t3.large`, `
 No terminal do CloudShell, execute:
 
 ```sh
-curl -sS https://raw.githubusercontent.com/infobarbosa/cassandra-cluster-administration/main/launch-lab.sh | bash
+curl -sS https://raw.githubusercontent.com/labzinho/cassandra-cluster-administration/main/launch-lab.sh | bash
 
 ```
 
@@ -164,7 +164,7 @@ Se o arquivo ainda não tiver chegado em `Keyspaces prontas.`, aguarde alguns se
 Assim que a carga terminar, confira a integridade do cluster de 6 nós:
 
 ```sh
-curl -sS https://raw.githubusercontent.com/infobarbosa/cassandra-cluster-administration/main/scripts/check.sh | bash
+curl -sS https://raw.githubusercontent.com/labzinho/cassandra-cluster-administration/main/scripts/check.sh | bash
 
 ```
 
@@ -1017,7 +1017,7 @@ Ao fim de cada aula, pare a instância: no Console AWS (`us-east-1`), **EC2** > 
 Rode o diagnóstico completo do cluster:
 
 ```sh
-curl -sS https://raw.githubusercontent.com/infobarbosa/cassandra-cluster-administration/main/scripts/check.sh | bash
+curl -sS https://raw.githubusercontent.com/labzinho/cassandra-cluster-administration/main/scripts/check.sh | bash
 
 ```
 
@@ -1036,7 +1036,7 @@ Para executar localmente no Docker (requer **8 GB de RAM** disponíveis para o D
 
 ```sh
 mkdir cassandra-cluster-lab && cd cassandra-cluster-lab
-curl -sSO https://raw.githubusercontent.com/infobarbosa/cassandra-cluster-administration/main/compose.yaml
+curl -sSO https://raw.githubusercontent.com/labzinho/cassandra-cluster-administration/main/compose.yaml
 docker compose up -d
 
 ```
